@@ -1,0 +1,4 @@
+/.totp-secret
+__pycache__/
+/generateur-totp/secret
+/site-tests/accounts.sqlite3*
